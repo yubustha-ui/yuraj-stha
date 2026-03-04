@@ -1,0 +1,14 @@
+=== LOCATION LINK TEST ===
+
+1. INDEX.HTML location card:
+                    <div class="location-card">
+                        <a href="https://www.google.com/maps?q=26.070444,93.939417" target="_blank" style="text-decoration: none; color: inherit;">
+                            <div class="location-icon">📍</div>
+                            <h4>Location</h4>
+                            <p>Dakuwaloi Pathar, Ghulpni, Assam 785601, India</p>
+                        </a>
+
+2. CONTACT.HTML location link:
+                        <h3>Location</h3>
+                        <p>Da-Kawali Pathar, Ghulapani<br>Assam, 785601, India</p>
+                        <a href="https://www.google.com/maps?q=26.070444,93.939417" target="_blank" class="contact-link">View Location</a>
